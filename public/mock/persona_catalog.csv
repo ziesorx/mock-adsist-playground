@@ -1,0 +1,25 @@
+persona_code,persona_name,tier_skew,expected_share,vehicle_anchors
+P01,Gen-Z First-Jobber Cafe-Crawler,A|B,0.061855670103092786,Honda City Hatch | MG MG3 | Mazda Mazda 2
+P02,EV-Premium,A,0.04639175257731959,BYD Atto 3 | Tesla Model 3 | Volvo XC40 Recharge
+P03,Sandwich Mom,C|D,0.07731958762886598,Honda CR-V | Toyota Veloz | Mitsubishi Xpander
+P04,Pickup Trader,D|F,0.06701030927835051,Isuzu D-Max | Toyota Hilux Revo | Mitsubishi Triton
+P05,Old-Money Sedan,A,0.030927835051546393,Mercedes E-Class E220d | BMW 5-Series 530e | Lexus ES300h
+P06,Tesla-Newbie,A,0.025773195876288662,Tesla Model 3 | Tesla Model Y
+P07,Blue-Collar Pickup Dad,D|F,0.08247422680412371,Toyota Hilux Revo | Mitsubishi Triton | Isuzu D-Max
+P08,Nightlife-Mod,A|B,0.025773195876288662,Honda Civic | Mazda Mazda 2
+P09,Premium-EV-Family,A|B,0.030927835051546393,Volvo EX40 | BYD Sealion 7
+P10,Eco-Hybrid,C,0.041237113402061855,Toyota C-HR | Honda Accord Hybrid | Toyota Corolla Cross
+P11,Hatchback Solo-Renter,A|B,0.04639175257731959,MG MG3 | Toyota Yaris ATIV | Mazda Mazda 2
+P12,Patriarch Sedan,C,0.041237113402061855,Toyota Camry | Honda Accord
+P13,Saleswoman SUV,B|C,0.04639175257731959,Honda HR-V | Mazda CX-3 | MG ZS
+P14,Truck Wholesale,D|F,0.030927835051546393,Hino 300 Series | Isuzu Elf
+P15,Civil-Servant Sedan,F,0.020618556701030927,Toyota Vios | Honda City
+P16,Retired Sedan,E|F,0.030927835051546393,Toyota Camry | Honda Accord
+P17,Gen-Z TikTok Influencer,A|B,0.020618556701030927,Subaru BRZ | Mini Cooper S
+P18,Suburban Tradesman,D|E,0.041237113402061855,Toyota Hilux Revo | Isuzu D-Max
+P19,Foreign-Resident SUV,A,0.020618556701030927,BMW X5 | Mercedes GLE
+P20,Mass Eco-Sedan,C|D,0.061855670103092786,Toyota Yaris ATIV | Honda City
+P21,Pickup-Modder Outdoor,D|F,0.030927835051546393,Toyota Hilux Revo | Mitsubishi Triton
+P22,Eco-Hybrid Office Lady,A|B,0.041237113402061855,Toyota Corolla Cross | Honda HR-V
+P23,Wedding-Convoy SUV,C|D,0.030927835051546393,Toyota Fortuner | Mitsubishi Pajero Sport
+P24,EV-Mass Commuter,C|D,0.04639175257731959,MG MG4 | Neta V | Wuling Bingo
